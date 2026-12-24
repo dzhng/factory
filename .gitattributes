@@ -3,3 +3,5 @@
 **/generated/** linguist-generated
 **/*.generated.* linguist-generated
 **/vendor/** linguist-vendored
+# Imported from dzhng/skills and maintained upstream.
+.agents/skills/isometric-motion/** linguist-vendored
